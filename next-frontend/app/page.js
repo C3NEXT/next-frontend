@@ -432,7 +432,7 @@ function VehicleFormModal({
           <label className="field">
             <span>Tipo</span>
 
-            <select name="tipo" defaultValue={vehicle?.tipo ?? ""} required>
+            <select class= "select" name="tipo" defaultValue={vehicle?.tipo ?? ""} required>
               <option value="">Selecione o tipo</option>
 
               <option value="Sedan">Sedan</option>
@@ -455,6 +455,7 @@ function VehicleFormModal({
             <span>Pagamento</span>
 
             <select
+              class= "select"
               name="tipoPreco"
               defaultValue={vehicle?.tipoPreco ?? ""}
               required
@@ -489,6 +490,7 @@ function VehicleFormModal({
             <span>Status</span>
 
             <select
+              class= "select"
               name="status"
               defaultValue={vehicle?.status ?? "Disponível"}
               required
